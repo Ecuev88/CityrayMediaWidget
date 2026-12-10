@@ -13,7 +13,7 @@ jobs:
       - name: Download signed APK from public Google Drive file
         run: |
           python -m pip install --quiet gdown
-          gdown --id '1-F4UbQ5DBja5-K4cU80WUJSvGw79SmUk' -O CityrayMediaWidget-1.1.2-signed.apk
+          gdown '1-F4UbQ5DBja5-K4cU80WUJSvGw79SmUk' -O CityrayMediaWidget-1.1.2-signed.apk
       - name: Verify published file checksum
         run: |
           echo '4a3c4ca89c637a9c9e1fadf38e36e63cb6fabb9b88176e26af55ef4069a8f56d  CityrayMediaWidget-1.1.2-signed.apk' | sha256sum --check
